@@ -1,0 +1,19 @@
+<svg viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="1080" height="1080" fill="#0f1b3d"/>
+<rect x="54" y="54" width="972" height="972" fill="none" stroke="#3b6fa0" stroke-width="2" stroke-opacity="0.5"/>
+<text x="966" y="110" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2" fill="#6b9ac4">03 / 03</text>
+<text x="540" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="4" fill="#6b9ac4">READY WHEN YOU ARE</text>
+<text x="540" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="70" fill="#f5f7fa">
+<tspan x="540" dy="0">Your first consultation</tspan>
+<tspan x="540" dy="88">is</tspan>
+</text>
+<text x="540" y="596" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="70" fill="#6b9ac4">complimentary.</text>
+<text x="540" y="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#c9d3e0">
+<tspan x="540" dy="0">By appointment only, for students</tspan>
+<tspan x="540" dy="42">who were always aiming higher.</tspan>
+</text>
+<rect x="290" y="790" width="500" height="90" rx="45" fill="#f5f7fa"/>
+<text x="540" y="846" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="600" letter-spacing="1.5" fill="#0f1b3d">BOOK A FREE CONSULTATION</text>
+<text x="540" y="920" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2" fill="#6b9ac4">LINK IN BIO</text>
+<text x="540" y="1000" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="5" fill="#f5f7fa">PEMBROKE EDUCATION CIRCLE</text>
+</svg>

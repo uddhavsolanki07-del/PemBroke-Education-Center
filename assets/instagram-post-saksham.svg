@@ -1,0 +1,16 @@
+<svg viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="1080" height="1080" fill="#0f1b3d"/>
+<rect x="54" y="54" width="972" height="972" fill="none" stroke="#3b6fa0" stroke-width="2" stroke-opacity="0.5"/>
+<text x="540" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="6" fill="#6b9ac4">PEMBROKE EDUCATION CIRCLE</text>
+<text x="540" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="140" fill="#3b6fa0" fill-opacity="0.35">&#8220;</text>
+<text x="540" y="430" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="62" fill="#f5f7fa">
+<tspan x="540" dy="0">Sara helped me figure out</tspan>
+<tspan x="540" dy="86">what my story actually was &#8212;</tspan>
+<tspan x="540" dy="86">not what I thought sounded</tspan>
+<tspan x="540" dy="86">impressive, but what was</tspan>
+<tspan x="540" dy="86">honestly, deeply mine.</tspan>
+</text>
+<line x1="480" y1="850" x2="600" y2="850" stroke="#3b6fa0" stroke-width="3"/>
+<text x="540" y="905" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" letter-spacing="2" fill="#ffffff">SAKSHAM BANSAL</text>
+<text x="540" y="942" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="1" fill="#6b9ac4">COLUMBIA UNIVERSITY &#183; FULL TUITION WAIVER</text>
+</svg>

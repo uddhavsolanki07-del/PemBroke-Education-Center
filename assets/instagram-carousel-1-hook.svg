@@ -1,0 +1,12 @@
+<svg viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="1080" height="1080" fill="#0f1b3d"/>
+<rect x="54" y="54" width="972" height="972" fill="none" stroke="#3b6fa0" stroke-width="2" stroke-opacity="0.5"/>
+<text x="966" y="110" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2" fill="#6b9ac4">01 / 03</text>
+<text x="540" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#f5f7fa">
+<tspan x="540" dy="0">Full scholarships</tspan>
+<tspan x="540" dy="100">aren&#8217;t the exception.</tspan>
+</text>
+<text x="540" y="648" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="82" fill="#6b9ac4">They&#8217;re the target.</text>
+<text x="540" y="900" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="4" fill="#c9d3e0">SWIPE FOR THE TRACK RECORD &#8594;</text>
+<text x="540" y="1000" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="5" fill="#f5f7fa">PEMBROKE EDUCATION CIRCLE</text>
+</svg>

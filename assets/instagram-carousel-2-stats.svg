@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1080 1080" width="1080" height="1080" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="1080" height="1080" fill="#0f1b3d"/>
+<rect x="54" y="54" width="972" height="972" fill="none" stroke="#3b6fa0" stroke-width="2" stroke-opacity="0.5"/>
+<text x="966" y="110" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2" fill="#6b9ac4">02 / 03</text>
+<text x="540" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="4" fill="#6b9ac4">THE TRACK RECORD</text>
+<line x1="150" y1="330" x2="930" y2="330" stroke="#2c3a5c" stroke-width="1"/>
+<text x="150" y="420" font-family="Georgia, serif" font-size="86" fill="#f5f7fa">Top 50</text>
+<text x="150" y="462" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="1" fill="#c9d3e0">Global universities &#8212; placement track record</text>
+<line x1="150" y1="512" x2="930" y2="512" stroke="#2c3a5c" stroke-width="1"/>
+<text x="150" y="602" font-family="Georgia, serif" font-size="86" fill="#f5f7fa">Full</text>
+<text x="150" y="644" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="1" fill="#c9d3e0">Tuition waivers &#8212; placed for students</text>
+<line x1="150" y1="694" x2="930" y2="694" stroke="#2c3a5c" stroke-width="1"/>
+<text x="150" y="784" font-family="Georgia, serif" font-size="86" fill="#f5f7fa">7</text>
+<text x="150" y="826" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="1" fill="#c9d3e0">Programme phases &#8212; the Full Journey</text>
+<line x1="150" y1="876" x2="930" y2="876" stroke="#2c3a5c" stroke-width="1"/>
+<text x="540" y="1000" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="5" fill="#f5f7fa">PEMBROKE EDUCATION CIRCLE</text>
+</svg>
