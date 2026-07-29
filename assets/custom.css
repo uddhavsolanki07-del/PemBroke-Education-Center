@@ -2,6 +2,16 @@
    That file only contains utility classes the original site happened to use,
    so any new visual treatment not present there is written by hand here. */
 
+.pec-logo-mark {
+  height: 34px;
+  width: 34px;
+  margin-right: 10px;
+  vertical-align: middle;
+  display: inline-block;
+  position: relative;
+  top: -2px;
+}
+
 .pec-monogram {
   width: 68px;
   height: 68px;
