@@ -1,4 +1,28 @@
 User-agent: *
 Allow: /
 
+# Explicitly welcome AI crawlers/answer engines (already covered by the
+# wildcard above, but listed for clarity as these are checked separately
+# by some tools).
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://pembrokeeducationcircle.com/sitemap.xml

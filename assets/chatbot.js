@@ -17,7 +17,7 @@
     },
     {
       q: "Where are you located?",
-      a: "We're based in Mumbai, India, and work strictly by appointment. Consultations can also be conducted over video call, wherever you are.",
+      a: "We work with families across India, strictly by appointment. Consultations are conducted over video call, wherever you are.",
       links: [["Contact Us", "contact.html"]]
     },
     {

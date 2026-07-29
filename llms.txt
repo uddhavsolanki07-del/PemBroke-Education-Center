@@ -1,0 +1,24 @@
+# Pembroke Education Circle
+
+> University admissions counselling for India's most ambitious students, placing them in the world's finest universities with a focus on full tuition waivers and scholarships.
+
+Pembroke Education Circle is a selective, appointment-only counselling practice serving students across India. It is led by Sara Rathore and works with counsellors covering the United States, United Kingdom, Europe, Canada, and Australia.
+
+## Programmes
+- The Full Journey: Grade 10 onwards, 18-24 months, full profile-building through application. See /programmes-full-journey.html
+- The Application Circle: Grade 11-12, 4-6 months, for students ready to apply. See /programmes-application-circle.html
+
+## Key facts
+- Students have been placed with full or partial tuition waivers at universities including Columbia University, California Institute of Technology (Caltech), and Boston University.
+- Consultations are free, conducted by video call, and by appointment only.
+- Areas served: all of India.
+- Contact: hello@pembrokeeducationcircle.com
+
+## Pages
+- Home: /
+- Programmes: /programmes.html
+- About / team: /about.html
+- Success stories: /stories.html
+- Blog: /blog.html
+- Contact: /contact.html
+- Book a consultation: /consultation.html
